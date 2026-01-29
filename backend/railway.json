@@ -1,0 +1,16 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "NIXPACKETS",
+    "buildCommand": "pip install -r requirements.txt",
+    "watchPatterns": ["**/*.py"]
+  },
+  "deploy": {
+    "numReplicas": 1,
+    "startCommand": "uvicorn main:app --host 0.0.0.0 --port $PORT",
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10,
+    "healthcheckPath": "/api/health",
+    "healthcheckTimeout": 30
+  }
+}

@@ -1,0 +1,17 @@
+# Local / secrets
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Code graph RAG (vectors DB)
+.code-graph-rag/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+*.swp
+*.swo
